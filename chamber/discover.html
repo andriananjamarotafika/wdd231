@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="This is the Home page for the Madagascar Chamber of Commerce web site and it describe weather and current event.">
+        <meta name="author" content="Andriananjamarotafika Heriniaina">
+        <title>Madagascar Chamber of Commerce</title>
+        <link rel="icon" href="images/favicon.svg">
+        <meta property="og:title" content="Madagascar Chamber Of Commerce">
+        <meta property="og:description" content="This is a web page for the Madagascar Chamber of Commerce.">
+        <meta property="og:image"
+            content="https://andriananjamarotafika.github.io/wdd231/chamber/images/madagascar-chamber-of-commerce.webp">
+        <meta property="og:url" content="https://andriananjamarotafika.github.io/wdd231/chamber/index.html">
+        <link rel="stylesheet" href="../styles/normalize.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="styles/base.css">
+        <script src="scripts/navigation.js" defer></script>
+        <script src="../scripts/date.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <div class="brand">
+                <img src="images/favicon.svg" alt="Madagascar Chamber Of Commerce Logo" width="100" height="100">
+                <span>Madagascar Chamber Of Commerce</span>
+            </div>
+            <button id="nav-button" class="hamburger" aria-label="Toggle navigation" aria-expanded="false"></button>
+            <nav id="nav-bar" class="navbar" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="directory.html">Directory</a></li>
+                    <li><a href="join.html">Join</a></li>
+                    <li><a href="discover.html" aria-current=" page">Discover</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main></main>
+        <footer>
+            <div class="footer-contact">
+                <h2>Contact</h2>
+                <address>
+                    <p>VT 68 L Andohanimandroseza</p>
+                    <p>Antananarivo 101, Madagascar</p>
+                    <p><a href="mailto:info@madachamberofcommerce.org">info@madachamberofcommerce.org</a></p>
+                    <p><a href="tel:+26139900993">(+261) 39 90 09 93</a></p>
+                </address>
+            </div>
+            <div class="footer-social">
+                <h2>Follow us</h2>
+                <div class="icon" role="group" aria-label="Social media links">
+                    <a href="https://www.facebook.com/" aria-label="Facebook">
+                        <img src="images/facebook.svg" alt="" width="40" height="40">
+                    </a>
+                    <a href="https://www.linkedin.com/" aria-label="LinkedIn">
+                        <img src="images/linkedin.svg" alt="" width="40" height="40">
+                    </a>
+                    <a href="https://twitter.com/" aria-label="Twitter">
+                        <img src="images/twitter.svg" alt="" width="40" height="40">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-meta">
+                <h2>WDD 231 Class Project</h2>
+                <p>Heriniaina Andriananjamarotafika</p>
+                <p>
+                    &copy; <span id="current-year"></span> Madagascar Chamber Of Commerce - Madagascar - All
+                    rights reserved.
+                </p>
+                <p id="lastModified"></p>
+            </div>
+        </footer>
+
+    </body>
+
+</html>

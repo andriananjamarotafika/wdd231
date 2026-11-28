@@ -1,0 +1,12 @@
+#thank-you {
+    max-width: 60rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: var(--w-color);
+    box-shadow: 0 4px 14px #00000042;
+    font-size: 1.5rem;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
