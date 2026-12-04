@@ -1,0 +1,185 @@
+/* MadaGo planning page */
+:root {
+  --ocean: #155e75;
+  --turquoise: #2a9d9f;
+  --coral: #e76f51;
+  --sand: #f4e7d3;
+  --ink: #243b45;
+  --muted: #526a70;
+  --white: #ffffff;
+  --line: #d6e1df;
+}
+
+body {
+  margin: 0;
+  background: var(--sand);
+  color: var(--ink);
+  font-family: "Montserrat", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--ocean);
+}
+
+a:focus {
+  outline: 3px solid var(--ocean);
+}
+
+.hero {
+  padding: 64px 8%;
+  background: var(--ocean);
+  color: var(--white);
+  border-bottom: 8px solid var(--coral);
+}
+
+.eyebrow {
+  color: var(--sand);
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 48px;
+}
+
+h2, h3 {
+  color: var(--ocean);
+}
+
+main {
+  width: 90%;
+  max-width: 1080px;
+  margin: 32px auto;
+}
+
+section {
+  margin-bottom: 24px;
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.grid, .palette {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.card, .type-sample {
+  padding: 16px;
+  background: var(--sand);
+  border-radius: 8px;
+}
+
+.scenario-list li {
+  margin: 10px 0;
+}
+
+.swatch {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.color-chip {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.swatch span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.swatch strong, .swatch span {
+  display: block;
+}
+
+.note {
+  padding: 16px;
+  background: var(--sand);
+  border-radius: 8px;
+}
+
+.wireframe-figure {
+  margin: 16px 0 0;
+}
+
+.wireframe-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.wireframe-caption {
+  color: var(--muted);
+}
+
+footer {
+  padding: 24px;
+  background: var(--ocean);
+  color: var(--white);
+  text-align: center;
+}
+
+.color-chip.chip-ocean {
+  background: #155e75;
+}
+
+.color-chip.chip-turquoise {
+  background: #2a9d9f;
+}
+
+.color-chip.chip-coral {
+  background: #e76f51;
+}
+
+.color-chip.chip-sand {
+  background: #f4e7d3;
+}
+
+.color-chip.chip-ink {
+  background: #243b45;
+}
+
+.color-chip.chip-white {
+  background: #ffffff;
+}
+
+@media (max-width: 650px) {
+  .hero {
+    padding: 40px 6%;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  main {
+    width: 94%;
+    margin: 20px auto;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  .grid, .palette {
+    grid-template-columns: 1fr;
+  }
+}
