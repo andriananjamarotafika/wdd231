@@ -28,3 +28,25 @@ place.forEach((place) => {
     main.appendChild(card);
 
 });
+
+const messageElement = document.querySelector("#message");
+const millisecondsPerDay = 1000 * 60 * 60 * 24;
+const now = Date.now();
+const lastVisit = Number(localStorage.getItem("lastVisit"));
+let message;
+
+if (!lastVisit) {
+    message = "Welcome! Let us know if you have any questions.";
+} else {
+    const days = Math.floor((now - lastVisit) / millisecondsPerDay);
+
+    if (days < 1) {
+        message = "Back so soon! Awesome!";
+    } else {
+        const unit = days === 1 ? "day" : "days";
+        message = `You last visited ${days} ${unit} ago.`;
+    }
+}
+
+messageElement.textContent = message;
+localStorage.setItem("lastVisit", now);
