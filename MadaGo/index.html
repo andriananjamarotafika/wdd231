@@ -4,106 +4,147 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Planning document for MadaGo, a travel and weather planning website.">
-    <meta name="author" content="Heriniaina Andriananjamarotafika">
-    <title>MadaGo | Website Planning</title>
+    <meta name="description" content="MadaGo helps you choose when and where to go in Madagascar.">
+    <meta name="author" content="Andriananjamarotafika Heriniaina">
+    <title>Home Page | MadaGo</title>
+    <link rel="icon" href="images/favicon.svg">
+    <meta property="og:title" content="MadaGo - Madagascar Travel Anywhere">
+    <meta property="og:description" content="MadaGo helps you choose when and where to go in Madagascar.">
+    <meta property="og:image" content="https://andriananjamarotafika.github.io/wdd231/Madago/images/madago.webp">
+    <meta property="og:url" content="https://andriananjamarotafika.github.io/wdd231/MadaGo/index.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap"
       rel="stylesheet">
-    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <script src="data/destinations.js" defer></script>
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/home.js" defer></script>
   </head>
 
   <body>
-    <header class="hero">
-      <p class="eyebrow">Website planning document</p>
-      <h1>MadaGo</h1>
-      <p>A travel and weather planner for discovering Madagascar and choosing when and where to go.</p>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="MadaGo home">Mada<span>Go</span></a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"
+          aria-controls="site-nav"></button>
+        <nav id="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="weather.html">Weather</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-    <main>
-      <section aria-labelledby="name-heading">
-        <h2 id="name-heading">1. Site name</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>MadaGo</h3>
-            <p>"MadaGo" : short, memorable, and travel-friendly, with “Mada” for Madagascar and “Go” for getting out to
-              explore.</p>
-          </article>
-          <article class="card">
-            <h3>Optional domain idea</h3>
-            <p><strong>madago.com</strong></p>
-            <p>This is a suggested name only; its availability has not been checked.</p>
-          </article>
+    <div class="visit">
+      <div class="wrap">
+        <p id="visit-message" aria-live="polite"></p>
+      </div>
+    </div>
+    <main id="main">
+
+      <section class="hero" aria-labelledby="hero-title">
+        <img src="images/madago-hero.webp" alt="" width="1600" height="700">
+        <div class="wrap">
+          <h1 id="hero-title">Find the right place and the right month for Madagascar</h1>
+          <p>See lemurs in the rainforest, walk among baobabs or dive off Nosy Be. Check the forecast, then send us a
+            trip request.</p>
+          <div class="hero-actions">
+            <a class="btn btn-sand" href="destinations.html">Start planning</a>
+            <a class="btn btn-line" href="weather.html">Check the weather</a>
+          </div>
         </div>
       </section>
-
-      <section aria-labelledby="purpose-heading">
-        <h2 id="purpose-heading">2. Site purpose</h2>
-        <p>MadaGo helps travelers explore destinations across Madagascar and plan a personal trip.
-          Visitors can browse and filter destination information, read about highlights and recommended seasons, check
-          current weather forecasts, and save places to a trip list that remains in their browser.</p>
+      <section class="wrap" aria-labelledby="popular">
+        <div class="section-head">
+          <h2 id="popular">Popular destinations</h2>
+          <a href="destinations.html">See all destinations</a>
+        </div>
+        <div class="grid" id="featured">
+          <p>Loading destinations…</p>
+        </div>
       </section>
-
-      <section aria-labelledby="scenarios-heading">
-        <h2 id="scenarios-heading">3. Visitor scenarios</h2>
-        <ul class="scenario-list">
-          <li>Which destinations in Madagascar are best for wildlife, and what time of year should I visit?</li>
-          <li>What is the current weather forecast for Nosy Be before I plan beach activities?</li>
-          <li>How can I compare destinations in different regions of Madagascar?</li>
-          <li>Can I save places I am interested in and return to my trip list later?</li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="color-heading">
-        <h2 id="color-heading">4. Color scheme</h2>
-        <p>The palette uses ocean blue and turquoise with a coral accent and warm sand background. Together they suggest
-          the coast and landscapes of a travel destination while keeping text readable. These colors are used throughout
-          this planning document and are intended for the website design.</p>
-        <div class="palette" aria-label="Selected colors and intended uses">
-          <div class="swatch"><span class="color-chip chip-ocean"></span>
-            <div><strong>Ocean blue · #155E75</strong><span>Hero, footer, major headings</span></div>
+      <section class="wrap" aria-labelledby="how">
+        <h2 id="how">How MadaGo works</h2>
+        <div class="steps">
+          <div class="panel">
+            <h3>Browse by region</h3>
+            <p>Choose a region and see which destinations are there.</p>
           </div>
-          <div class="swatch"><span class="color-chip chip-turquoise"></span>
-            <div><strong>Turquoise · #2A9D9F</strong><span>Card accents and interactive emphasis</span></div>
+          <div class="panel">
+            <h3>Check the weather</h3>
+            <p>See today's weather for any destination.</p>
           </div>
-          <div class="swatch"><span class="color-chip chip-coral"></span>
-            <div><strong>Coral · #E76F51</strong><span>Small highlights and focus indicators</span></div>
-          </div>
-          <div class="swatch"><span class="color-chip chip-sand"></span>
-            <div><strong>Warm sand · #F4E7D3</strong><span>Page and card backgrounds</span></div>
-          </div>
-          <div class="swatch"><span class="color-chip chip-ink"></span>
-            <div><strong>Deep blue-gray · #243B45</strong><span>Body text</span></div>
-          </div>
-          <div class="swatch"><span class="color-chip chip-white"></span>
-            <div><strong>White · #FFFFFF</strong><span>Content panels and text on ocean blue</span></div>
+          <div class="panel">
+            <h3>Request your trip</h3>
+            <p>Pick a place, fill in the short form and we will contact you about your trip.</p>
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="type-heading">
-        <h2 id="type-heading">5. Typography</h2>
-        <div class="type-sample serif"><strong>Montserrat</strong><br>Used for the site name and section headings for a
-          consistent, contemporary travel identity.</div>
-        <div class="type-sample"><strong>Montserrat</strong><br>Used throughout body copy, labels, and controls for a
-          clean, consistent reading experience.</div>
-      </section>
-
-      <section aria-labelledby="wireframe-heading">
-        <h2 id="wireframe-heading">6. Home page wireframe</h2>
-        <p class="note">Black-and-white planning sketch for the mobile and desktop home page layouts.</p>
-        <figure class="wireframe-figure">
-          <img src="images/madago.png"
-            alt="Black-and-white sketch showing stacked mobile home page content beside a wider desktop layout with navigation and three destination cards"
-            class="wireframe-image">
-          <figcaption class="wireframe-caption">Mobile layout stacks the content vertically. The larger layout uses a
-            horizontal navigation bar and three destination cards across.</figcaption>
-        </figure>
-      </section>
     </main>
-    <footer>
-      <p>MadaGo · Website planning</p>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div>
+          <h2>MadaGo</h2>
+          <p>Mada for Madagascar, Go for getting out to explore it. Choose when and where to go.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="weather.html">Weather</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Weather data</h2>
+          <p>Current weather comes from <a href="https://openweathermap.org/" target="_blank"
+              rel="noopener">OpenWeatherMap</a>.</p>
+        </div>
+        <p class="small">&copy; <span id="year">2026</span> MadaGo. Planner for travelers to Madagascar.</p>
+      </div>
     </footer>
+    <dialog id="trip-dialog" aria-labelledby="trip-dialog-title">
+      <form method="get" action="thankyou.html" class="dialog-form">
+        <h2 id="trip-dialog-title">Request this trip</h2>
+        <p>Tell us about your trip and we will contact you.</p>
+        <div><label for="trip-place">Destination</label><select id="trip-place" name="place" required></select></div>
+        <div><label for="trip-name">Your name</label><input id="trip-name" name="name" type="text" autocomplete="name"
+            required></div>
+        <div><label for="trip-email">Email</label><input id="trip-email" name="email" type="email" autocomplete="email"
+            required></div>
+        <div><label for="trip-phone">Phone (optional)</label><input id="trip-phone" name="phone" type="tel"
+            autocomplete="tel"></div>
+        <div class="two">
+          <div><label for="trip-month">Month of travel</label><select id="trip-month" name="month">
+              <option value="">Not sure yet</option>
+              <option value="January">January</option>
+              <option value="February">February</option>
+              <option value="March">March</option>
+              <option value="April">April</option>
+              <option value="May">May</option>
+              <option value="June">June</option>
+              <option value="July">July</option>
+              <option value="August">August</option>
+              <option value="September">September</option>
+              <option value="October">October</option>
+              <option value="November">November</option>
+              <option value="December">December</option>
+            </select></div>
+          <div><label for="trip-travelers">Travelers</label><input id="trip-travelers" name="travelers" type="number"
+              min="1" max="20" value="2"></div>
+        </div>
+        <div><label for="trip-message">Message (optional)</label><textarea id="trip-message" name="message"
+            placeholder="Tell us what you would like to see or do"></textarea></div>
+        <div class="actions"><button class="btn" type="submit">Send request</button><button class="btn btn-ghost"
+            type="button" id="trip-cancel">Cancel</button></div>
+      </form>
+    </dialog>
+
   </body>
 
 </html>

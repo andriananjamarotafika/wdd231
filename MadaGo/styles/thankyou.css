@@ -1,0 +1,23 @@
+/* Thank-you page */
+.summary {
+  margin: 0 0 20px 0;
+}
+
+.summary div {
+  display: flex;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.summary dt {
+  width: 130px;
+  flex-shrink: 0;
+  font-weight: 700;
+  color: var(--ocean);
+}
+
+.summary dd {
+  margin: 0;
+  word-break: break-word;
+}

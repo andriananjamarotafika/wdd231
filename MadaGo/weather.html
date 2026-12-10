@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Weather forecast for Madagascar destinations.">
+    <meta name="author" content="Andriananjamarotafika Heriniaina">
+    <title>Weather | MadaGo</title>
+    <link rel="icon" href="images/favicon.svg">
+    <meta property="og:title" content="MadaGo - Madagascar Travel Anywhere">
+    <meta property="og:description" content="MadaGo helps you choose when and where to go in Madagascar.">
+    <meta property="og:image" content="https://andriananjamarotafika.github.io/wdd231/Madago/images/madago.webp">
+    <meta property="og:url" content="https://andriananjamarotafika.github.io/wdd231/MadaGo/index.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/weather.css">
+    <script src="data/destinations.js" defer></script>
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/weather.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="MadaGo home">Mada<span>Go</span></a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"
+          aria-controls="site-nav"></button>
+        <nav id="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="weather.html" aria-current="page">Weather</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <div class="page-title">
+        <div class="wrap">
+          <h1>Weather</h1>
+          <p>The weather right now at your Madagascar destination.</p>
+        </div>
+      </div>
+      <section class="wrap" aria-label="Current weather">
+        <div class="card-weather" aria-live="polite"></div>
+        <p class="weather-actions"><button class="btn" type="button" id="request-btn">Request this trip</button></p>
+        <p class="weather-actions"><a href="destinations.html">Choose another destination</a></p>
+      </section>
+
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div>
+          <h2>MadaGo</h2>
+          <p>Mada for Madagascar, Go for getting out to explore it. Choose when and where to go.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="weather.html">Weather</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Weather data</h2>
+          <p>Current weather comes from <a href="https://openweathermap.org/" target="_blank"
+              rel="noopener">OpenWeatherMap</a>.</p>
+        </div>
+        <p class="small">&copy; <span id="year">2026</span> MadaGo. Planner for travelers to Madagascar.</p>
+      </div>
+    </footer>
+    <dialog id="trip-dialog" aria-labelledby="trip-dialog-title">
+      <form method="get" action="thankyou.html" class="dialog-form">
+        <h2 id="trip-dialog-title">Request this trip</h2>
+        <p>Tell us about your trip and we will contact you.</p>
+        <div><label for="trip-place">Destination</label><select id="trip-place" name="place" required></select></div>
+        <div><label for="trip-name">Your name</label><input id="trip-name" name="name" type="text" autocomplete="name"
+            required></div>
+        <div><label for="trip-email">Email</label><input id="trip-email" name="email" type="email" autocomplete="email"
+            required></div>
+        <div><label for="trip-phone">Phone (optional)</label><input id="trip-phone" name="phone" type="tel"
+            autocomplete="tel"></div>
+        <div class="two">
+          <div><label for="trip-month">Month of travel</label><select id="trip-month" name="month">
+              <option value="">Not sure yet</option>
+              <option value="January">January</option>
+              <option value="February">February</option>
+              <option value="March">March</option>
+              <option value="April">April</option>
+              <option value="May">May</option>
+              <option value="June">June</option>
+              <option value="July">July</option>
+              <option value="August">August</option>
+              <option value="September">September</option>
+              <option value="October">October</option>
+              <option value="November">November</option>
+              <option value="December">December</option>
+            </select></div>
+          <div><label for="trip-travelers">Travelers</label><input id="trip-travelers" name="travelers" type="number"
+              min="1" max="20" value="2"></div>
+        </div>
+        <div><label for="trip-message">Message (optional)</label><textarea id="trip-message" name="message"
+            placeholder="Tell us what you would like to see or do"></textarea></div>
+        <div class="actions"><button class="btn" type="submit">Send request</button><button class="btn btn-ghost"
+            type="button" id="trip-cancel">Cancel</button></div>
+      </form>
+    </dialog>
+  </body>
+
+</html>

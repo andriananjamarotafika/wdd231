@@ -1,0 +1,30 @@
+/* Weather page */
+.card-weather {
+  max-width: 380px;
+  margin: 0 auto 20px auto;
+  padding: 24px;
+  text-align: center;
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.card-weather img {
+  margin: 0 auto;
+}
+
+#temperature {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--ocean);
+  margin-bottom: 8px;
+}
+
+#description {
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.weather-actions {
+  text-align: center;
+}
