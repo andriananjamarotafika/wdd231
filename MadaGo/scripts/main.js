@@ -1,5 +1,5 @@
 
-// ----- Menu button (small screens) -----
+//Menu button (small screens) 
 const menuButton = document.querySelector(".nav-toggle");
 const nav = document.querySelector("#site-nav");
 
@@ -10,10 +10,10 @@ menuButton.addEventListener("click", function () {
   menuButton.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
 });
 
-// ----- Footer year -----
+//Footer year 
 document.querySelector("#year").textContent = new Date().getFullYear();
 
-// ----- Last visit message (home page only), saved in localStorage -----
+//Last visit message (home page only), saved in localStorage 
 const visitMessage = document.querySelector("#visit-message");
 
 if (visitMessage) {
@@ -36,7 +36,7 @@ if (visitMessage) {
   localStorage.setItem("madagoLastVisit", now);
 }
 
-// ----- Get the destinations from the JSON file -----
+//Get the destinations from the JSON file 
 async function getDestinations() {
   try {
     const response = await fetch("data/destinations.json");
@@ -47,7 +47,7 @@ async function getDestinations() {
   }
 }
 
-// ----- Trip request form (a <dialog> pop-up) -----
+//  Trip request form (a <dialog> pop-up) 
 const tripDialog = document.querySelector("#trip-dialog");
 
 async function openTripForm(placeId) {
@@ -73,7 +73,7 @@ if (tripDialog) {
   });
 }
 
-// ----- Show destination cards inside a container -----
+//  Show destination cards inside a container 
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 function bestTime(place) {
