@@ -53,7 +53,44 @@
         <p class="weather-actions"><button class="btn" type="button" id="request-btn">Request this trip</button></p>
         <p class="weather-actions"><a href="destinations.html">Choose another destination</a></p>
       </section>
-
+      <dialog id="trip-dialog" aria-labelledby="trip-dialog-title">
+        <form method="get" action="thankyou.html" class="dialog-form">
+          <h2 id="trip-dialog-title">Request this trip</h2>
+          <p>Tell us about your trip and we will contact you.</p>
+          <div><label for="trip-place">Destination</label><select id="trip-place" name="place" required>
+              <option value="" selected disabled>Select a destination</option>
+            </select></div>
+          <div><label for="trip-name">Your name</label><input id="trip-name" name="name" type="text" autocomplete="name"
+              required></div>
+          <div><label for="trip-email">Email</label><input id="trip-email" name="email" type="email"
+              autocomplete="email" required></div>
+          <div><label for="trip-phone">Phone (optional)</label><input id="trip-phone" name="phone" type="tel"
+              autocomplete="tel"></div>
+          <div class="two">
+            <div><label for="trip-month">Month of travel</label><select id="trip-month" name="month">
+                <option value="">Not sure yet</option>
+                <option value="January">January</option>
+                <option value="February">February</option>
+                <option value="March">March</option>
+                <option value="April">April</option>
+                <option value="May">May</option>
+                <option value="June">June</option>
+                <option value="July">July</option>
+                <option value="August">August</option>
+                <option value="September">September</option>
+                <option value="October">October</option>
+                <option value="November">November</option>
+                <option value="December">December</option>
+              </select></div>
+            <div><label for="trip-travelers">Travelers</label><input id="trip-travelers" name="travelers" type="number"
+                min="1" max="20" value="2"></div>
+          </div>
+          <div><label for="trip-message">Message (optional)</label><textarea id="trip-message" name="message"
+              placeholder="Tell us what you would like to see or do"></textarea></div>
+          <div class="actions"><button class="btn" type="submit">Send request</button><button class="btn btn-ghost"
+              type="button" id="trip-cancel">Cancel</button></div>
+        </form>
+      </dialog>
     </main>
     <footer class="site-footer">
       <div class="wrap">
@@ -75,44 +112,11 @@
               rel="noopener">OpenWeatherMap</a>.</p>
         </div>
         <p class="small">&copy; <span id="year">2026</span> MadaGo. Planner for travelers to Madagascar.</p>
+        <p>🇲🇬 Heriniaina
+          Andriananjamarotafika 🇲🇬 - Madagascar - All rights reserved.</p>
       </div>
     </footer>
-    <dialog id="trip-dialog" aria-labelledby="trip-dialog-title">
-      <form method="get" action="thankyou.html" class="dialog-form">
-        <h2 id="trip-dialog-title">Request this trip</h2>
-        <p>Tell us about your trip and we will contact you.</p>
-        <div><label for="trip-place">Destination</label><select id="trip-place" name="place" required></select></div>
-        <div><label for="trip-name">Your name</label><input id="trip-name" name="name" type="text" autocomplete="name"
-            required></div>
-        <div><label for="trip-email">Email</label><input id="trip-email" name="email" type="email" autocomplete="email"
-            required></div>
-        <div><label for="trip-phone">Phone (optional)</label><input id="trip-phone" name="phone" type="tel"
-            autocomplete="tel"></div>
-        <div class="two">
-          <div><label for="trip-month">Month of travel</label><select id="trip-month" name="month">
-              <option value="">Not sure yet</option>
-              <option value="January">January</option>
-              <option value="February">February</option>
-              <option value="March">March</option>
-              <option value="April">April</option>
-              <option value="May">May</option>
-              <option value="June">June</option>
-              <option value="July">July</option>
-              <option value="August">August</option>
-              <option value="September">September</option>
-              <option value="October">October</option>
-              <option value="November">November</option>
-              <option value="December">December</option>
-            </select></div>
-          <div><label for="trip-travelers">Travelers</label><input id="trip-travelers" name="travelers" type="number"
-              min="1" max="20" value="2"></div>
-        </div>
-        <div><label for="trip-message">Message (optional)</label><textarea id="trip-message" name="message"
-            placeholder="Tell us what you would like to see or do"></textarea></div>
-        <div class="actions"><button class="btn" type="submit">Send request</button><button class="btn btn-ghost"
-            type="button" id="trip-cancel">Cancel</button></div>
-      </form>
-    </dialog>
+
   </body>
 
 </html>
