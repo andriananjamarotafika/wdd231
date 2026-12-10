@@ -363,7 +363,7 @@ dialog {
 }
 
 dialog::backdrop {
-  background-color: rgba(36, 59, 69, 0.65);
+  background-color: #00000080;
 }
 
 .dialog-form {
