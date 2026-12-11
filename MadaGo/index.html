@@ -88,7 +88,9 @@
         <form method="get" action="thankyou.html" class="dialog-form">
           <h2 id="trip-dialog-title">Request this trip</h2>
           <p>Tell us about your trip and we will contact you.</p>
-          <div><label for="trip-place">Destination</label><select id="trip-place" name="place" required></select></div>
+          <div><label for="trip-place">Destination</label><select id="trip-place" name="place" required>
+              <option value="" selected disabled>Select a destination</option>
+            </select></div>
           <div><label for="trip-name">Your name</label><input id="trip-name" name="name" type="text" autocomplete="name"
               required></div>
           <div><label for="trip-email">Email</label><input id="trip-email" name="email" type="email"
